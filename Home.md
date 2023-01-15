@@ -2,9 +2,9 @@
 
 *Python scripts for AgiSoft Metashape Pro.* 
 
-Version: '2.2.0-beta'
+###### Version: "2.5.2"
 
-###### Compatible with Metashape Pro version: 1.8.x and 2.0.x
+###### Compatible with Metashape Pro version 2.0.x
 
 ---
 
