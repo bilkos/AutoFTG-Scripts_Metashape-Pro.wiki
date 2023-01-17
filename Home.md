@@ -3,7 +3,7 @@
 *Python scripts for AgiSoft Metashape Pro.* 
 
 
-###### Compatible with Metashape Pro version 2.0.x
+> Compatible with Metashape Pro version 2.0.x
 
 ---
 
