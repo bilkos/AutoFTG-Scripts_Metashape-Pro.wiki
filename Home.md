@@ -1,4 +1,4 @@
-# AutoFTG - Description & Basic usage
+# AutoFTG
 
 *Python scripts for AgiSoft Metashape Pro.* 
 
