@@ -19,7 +19,7 @@ Author: Boris Bilc (Slovenia)
 
 ### Menu Screenshot
 
-![Menu Screenshot](./menu_preview.jpg "Preview of AutoFTG menu in Metashape Pro")<br>
+![Menu Screenshot](https://github.com/bilkos/AutoFTG-Scripts_Metashape-Pro/blob/main/menu_preview.jpg "Preview of AutoFTG menu in Metashape Pro")<br>
 *Preview of AutoFTG menu in Metashape Pro*<br>
 
 ---
